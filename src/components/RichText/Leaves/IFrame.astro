@@ -1,0 +1,15 @@
+---
+const { leaf } = Astro.props;
+---
+
+{
+  leaf.iframe ? (
+    <iframe
+      src={leaf.link}
+    >
+      <slot />
+    </iframe>
+  ) : (
+    <slot />
+  )
+}
